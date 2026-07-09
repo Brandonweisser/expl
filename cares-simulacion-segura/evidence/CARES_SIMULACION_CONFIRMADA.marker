@@ -1,0 +1,10 @@
+{
+  "confirmed": true,
+  "kind": "CARES_SIMULACION_SEGURA",
+  "mode": "uaf_flow",
+  "query_id": "demo-query-01",
+  "sequence_len": 4,
+  "remote_addr": "127.0.0.1",
+  "time_utc": "2026-07-09T15:39:21.367450+00:00",
+  "note": "No se ejecuto ningun comando. Solo se registro la secuencia de prueba."
+}

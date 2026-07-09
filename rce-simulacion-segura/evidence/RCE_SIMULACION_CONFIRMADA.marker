@@ -1,0 +1,7 @@
+{
+  "confirmed": true,
+  "kind": "RCE_SIMULACION_SEGURA",
+  "scenario": "calc_simulada",
+  "remote_addr": "127.0.0.1",
+  "timestamp_utc": "2026-07-09T15:12:36.545893+00:00"
+}
